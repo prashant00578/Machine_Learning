@@ -1,0 +1,33 @@
+
+
+Instance-Based Learning
+
+Definition: Instance-Based Learning is a type of machine learning in which the model learns by memorizing 
+or storing training examples and compares new data with previously stored examples to make predictions.
+
+In simple words, it remembers previous examples and uses them to predict new results.
+
+Example:
+
+Suppose we want to identify whether a new fruit is an apple or an orange.
+1. The computer stores pictures of apples and oranges.
+2. A new fruit picture is provided.
+3. The computer compares it with previously stored pictures.
+4. It predicts the fruit based on the most similar examples.
+
+
+
+Model-Based Learning
+
+Definition: Model-Based Learning is a type of machine learning in which the model learns patterns from 
+training data and creates a mathematical model to make predictions on new data.
+
+In simple words, it studies the data, creates a model and uses that model to predict new results.
+
+Example:
+
+Suppose we want to predict house prices.
+1. Collect data about houses.
+2. Study house size, location and number of rooms.
+3. Create a mathematical model.
+4. Use the model to predict the price of a new house.

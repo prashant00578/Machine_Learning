@@ -1,0 +1,32 @@
+
+
+Machine Learning (ML) means teaching a computer to learn from data, so that it can make 
+predictions or decisions on its own without someone writing separate rules for every task.
+
+
+
+TRADITIONAL PROGRAMMING: you write the rule
+
+   Data: 100°C                 ┌────────────┐
+   ───────────────────────────►│            │      Output (answer)
+                               │  COMPUTER  ├────► 212°F
+   Program: F = C × 9/5 + 32   │            │
+   ───────────────────────────►└────────────┘
+
+
+
+
+MACHINE LEARNING: the computer finds the rule
+
+   Data: 0, 10, 100 (°C)       ┌────────────┐
+   ───────────────────────────►│            │      Program (model)
+                               │  COMPUTER  ├────► F ≈ C × 9/5 + 32
+   Output: 32, 50, 212 (°F)    │            │
+   ───────────────────────────►└────────────┘
+
+
+
+
+THEN USE THE MODEL on new data
+
+   37°C  ────►  [ Model ]  ────►  about 98.6°F

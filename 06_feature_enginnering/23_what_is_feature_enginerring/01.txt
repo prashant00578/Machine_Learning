@@ -1,0 +1,131 @@
+
+
+
+
+Feature Engineering
+
+Feature Engineering is the process of converting raw data into useful features so that a Machine Learning model can understand patterns and make better predictions.
+Diagram: Types of Feature Engineering
+
+
+
+
+
+                 FEATURE ENGINEERING
+                         |
+       ┌─────────────────┼──────────────────┐
+       |                 |                  |
+       ↓                 ↓                  ↓
+  FEATURE           FEATURE            FEATURE
+TRANSFORMATION    CONSTRUCTION        SELECTION
+       |
+       ├── Missing Value Imputation
+       |
+       ├── Handling Categorical Features
+       |
+       ├── Outlier Detection
+       |
+       └── Feature Scaling
+
+                         +
+                  FEATURE EXTRACTION
+
+
+
+
+
+
+1. Feature Transformation
+Changing or modifying existing features into a suitable format so that the ML model can understand them better.
+
+It has four techniques:
+
+A. Missing Value Imputation: Filling missing values in a dataset using Mean, Median or Mode.
+20, 25, ?, 30
+      ↓
+Fill Missing Value
+      ↓
+20, 25, 25, 30
+
+
+B. Handling Categorical Features: Converting text-based values into numerical values.
+Male, Female, Male
+        ↓
+   Label Encoding
+        ↓
+      0, 1, 0
+
+
+C. Outlier Detection: Finding unusually high or low values that are different from other data points.
+20, 25, 30, 35, 10L
+          ↓
+  Detect Outlier
+          ↓
+  10L = Possible Outlier
+
+
+D. Feature Scaling: Bringing numerical values into a similar range.
+Age = 25, Salary = 50000
+          ↓
+     Scaling
+          ↓
+  Comparable Values
+
+
+
+
+
+
+
+
+
+2. Feature Construction
+Creating new useful features from existing features to improve the performance of a Machine Learning model.
+
+Example: Creating Age using Date of Birth.
+Date of Birth + Current Date
+             ↓
+         Calculation
+             ↓
+          New Age
+
+
+
+
+
+
+
+
+
+3. Feature Selection
+Selecting only important features from the dataset and removing unnecessary or irrelevant features.
+
+Example: Selecting Area and Location to predict house prices.
+Area, Location, Bedrooms, ID
+             ↓
+     Select Important Features
+             ↓
+ Area, Location, Bedrooms
+
+
+
+
+
+
+
+
+
+4. Feature Extraction
+Converting a large number of features into a smaller number of meaningful features while keeping important information.
+
+Example: Using PCA to reduce 10 features into 2 components.
+Original Dataset
+  (10 Features)
+       ↓
+      PCA
+       ↓
+Feature Extraction
+       ↓
+Reduced Dataset
+  (2 Components)
+

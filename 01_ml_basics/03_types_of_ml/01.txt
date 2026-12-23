@@ -1,0 +1,76 @@
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+1. Supervised Learning
+Definition: Supervised learning is a type of machine learning in which a computer learns from labelled data. 
+It means the input data and the correct output are already provided to the computer.
+
+Examples:
+- Email spam detection: Identifying whether an email is spam or not spam.
+- House price prediction: Predicting house prices based on size, location and number of rooms.
+- Student result prediction: Predicting students' marks based on their previous performance.
+
+Main algorithms:
+- Linear Regression
+- Decision Tree
+- Support Vector Machine (SVM)
+- Random Forest
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+2. Unsupervised Learning
+Definition: Unsupervised learning is a type of machine learning in which a computer learns from unlabelled data. It finds hidden patterns, groups or relationships in the data without being given correct answers.
+
+Examples:
+- Customer grouping: Grouping customers according to their shopping habits.
+- Market analysis: Finding products that are frequently purchased together.
+- Social media analysis: Grouping people based on their interests.
+
+Main algorithms:
+- K-Means Clustering
+- Hierarchical Clustering
+- Apriori Algorithm
+- DBSCAN
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+3. Semi-Supervised Learning
+Definition: Semi-supervised learning is a type of machine learning that uses both labelled and unlabelled data for training. Usually, a small amount of labelled data and a large amount of unlabelled data are used.
+
+
+Examples:
+- Image classification: Identifying animals using a few labelled images and many unlabelled images.
+- Speech recognition: Learning to recognize speech using a small amount of labelled audio and a large amount of unlabelled audio.
+- Medical diagnosis: Using a few labelled medical reports and many unlabelled reports to help identify diseases.
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+
+4. Reinforcement Learning
+Definition: Reinforcement learning is a type of machine learning in which an agent learns by interacting with its environment. It receives rewards for correct actions and penalties for incorrect actions.
+
+Examples:
+- Self-driving cars: Learning how to drive safely through rewards and penalties.
+- Game playing: A computer learns to play chess by trying different moves.
+- Robot navigation: A robot learns to reach a destination without hitting obstacles.
+
+Main algorithms:
+- Q-Learning
+- Deep Q-Network (DQN)
+- SARSA
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------

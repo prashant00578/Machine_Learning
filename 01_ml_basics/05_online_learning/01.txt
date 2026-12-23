@@ -1,0 +1,24 @@
+
+
+Online Learning
+
+Definition: Online Learning is a type of machine learning in which the model learns continuously from new data. 
+It updates itself as new data arrives, rather than waiting for the entire dataset.
+
+Example: An email spam detection system continuously learns from new emails and updates its ability to identify spam.
+
+
+
+New Data 1
+     ↓
+Model Training
+     ↓
+Updated Model
+     ↓
+New Data 2
+     ↓
+Model Updates Again
+     ↓
+Improved Model
+     ↓
+Continuous Learning

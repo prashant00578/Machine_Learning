@@ -1,0 +1,65 @@
+
+
+Framing the Problem in Machine Learning
+
+
+1. Introduction to Framing the Problem
+Understanding what problem we want to solve using Machine Learning.
+
+
+
+2. Netflix Churn Rate
+Churn rate means the percentage of customers who stop using a service.
+
+Example: Predicting which Netflix users may cancel their subscriptions.
+
+
+
+3. Business Problem to ML Problem
+Converting a business problem into an ML task.
+
+Example:
+- Business Problem: Reduce Netflix customer cancellations.
+- ML Problem: Predict whether a customer will leave or stay.
+
+
+
+4. Types of Problems
+- Classification: Predict categories (Yes/No).
+- Regression: Predict numerical values.
+- Clustering: Group similar data.
+
+
+
+5. Current Solution
+Understanding how the company currently solves the problem and how ML can improve it.
+
+
+
+6. Getting Data
+Collecting the required data to train the ML model.
+
+Example: Customer watch time, subscription history and search activity.
+
+
+
+7. Metrics to Measure
+Measuring how well the ML model performs.
+
+Examples: Accuracy, Precision, Recall and F1 Score.
+
+
+
+
+8. Online vs Batch Learning
+- Online Learning: Model learns continuously from new data.
+- Batch Learning: Model trains on collected data at once and updates periodically.
+
+
+
+9. Check Assumptions
+Checking whether our assumptions are correct and whether the required data is available.
+
+
+The flow:
+Business Problem → ML Problem → Types of Problem → Current Solution → Getting Data → Metrics → Online vs Batch → Check Assumptions.

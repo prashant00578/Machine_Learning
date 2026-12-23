@@ -1,0 +1,32 @@
+
+
+Challenges in Machine Learning - 
+
+1. Data Collection: Data Collection is the process of gathering relevant data from different sources
+to train a machine learning model.
+
+2. Insufficient Data: Insufficient Data means having a very small amount of data to train a machine learning model properly.
+
+3. Non-Representative Data: Non-Representative Data refers to data that does not properly represent the 
+actual population or real-world conditions.
+
+4. Poor Quality Data: Poor Quality Data refers to data containing errors, missing values 
+duplicate records or incorrect information.
+
+5. Irrelevant Features: Irrelevant Features are the data attributes that do not help the 
+model make accurate predictions.
+
+6. Overfitting: Overfitting occurs when a model learns the training data too well but performs 
+poorly on new or unseen data.
+
+7. Underfitting: Underfitting occurs when a model is too simple to understand the patterns in 
+the training data properly.
+
+8. Software Integration: Software Integration is the process of connecting a trained machine learning 
+model with existing software applications or systems.
+
+9. Offline Learning/Deployment: Deployment is the process of making a trained machine learning model available for 
+real-world use. Offline learning means training the model separately rather than continuously learning from new data.
+
+10. Cost Involved: Cost Involved refers to the expenses required for data collection, model development, training 
+deployment and maintenance.

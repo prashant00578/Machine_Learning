@@ -1,0 +1,27 @@
+
+
+Plan of attack
+
+
+Preprocessing
+
+
+EDA
+
+
+Feature Selection
+
+
+Train Test Split
+
+
+Evaluating the model
+
+
+Accuracy Score
+
+
+Exporting the Model
+
+
+Deploying the Model on Cloud

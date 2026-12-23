@@ -1,0 +1,30 @@
+Artificial Intelligence (AI) is the broad goal of making machines do tasks that need human-like intelligence. 
+Example: a chess program that follows hand-written rules.
+
+
+Machine Learning (ML) is a part of AI where the machine learns patterns from data. 
+Example: predicting house prices from past sales.
+
+
+Deep Learning (DL) is a part of ML that uses neural networks with many layers.
+Example: recognizing faces in photos.
+
+
+
+
+
+
+┌──────────────────────────────────────────────┐
+│  ARTIFICIAL INTELLIGENCE (AI)                │
+│  Machines that act smart                     │
+│                                              │
+│   ┌──────────────────────────────────────┐   │
+│   │  MACHINE LEARNING (ML)               │   │
+│   │  Learns from data                    │   │
+│   │                                      │   │
+│   │   ┌──────────────────────────────┐   │   │
+│   │   │  DEEP LEARNING (DL)          │   │   │
+│   │   │  Multi-layer neural networks │   │   │
+│   │   └──────────────────────────────┘   │   │
+│   └──────────────────────────────────────┘   │
+└──────────────────────────────────────────────┘

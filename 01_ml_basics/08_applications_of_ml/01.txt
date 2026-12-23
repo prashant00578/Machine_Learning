@@ -1,0 +1,83 @@
+
+
+
+Applications of Machine Learning in Different Sectors
+Definition: Machine Learning is used in different industries to automate tasks, analyze data, make predictions and 
+improve decision-making.
+
+
+
+
+1. Application in Retail Sector
+Machine Learning helps retail businesses understand customer behaviour and improve sales.
+
+Product Recommendation: Suggests products based on customers' interests and previous purchases.
+
+Demand Prediction: Predicts future demand for products.
+
+Inventory Management: Helps maintain the correct stock of products.
+
+
+
+
+
+2. Banking and Finance
+Machine Learning helps banks and financial institutions improve security and manage financial activities.
+
+Fraud Detection: Identifies suspicious transactions.
+
+Credit Scoring: Predicts whether a customer can repay a loan.
+
+Risk Management: Helps banks identify and reduce financial risks.
+
+
+
+
+
+3. Transportation
+Machine Learning helps improve transportation systems, safety and traffic management.
+
+Self-Driving Cars: Helps vehicles detect objects and make driving decisions.
+
+Traffic Prediction: Predicts traffic conditions and congestion.
+
+Route Optimization: Finds the best routes to save time and fuel.
+
+
+
+
+
+4. Manufacturing
+Machine Learning helps industries improve production quality and efficiency.
+
+Predictive Maintenance: Predicts machine failures before they happen.
+
+Quality Control: Identifies defective products.
+
+Production Optimization: Improves manufacturing processes and reduces waste.
+
+
+
+
+
+5. Consumer Internet
+Machine Learning is widely used in internet-based services to provide personalized experiences.
+
+Search Engines: Shows relevant search results.
+
+Recommendation Systems: Suggests videos, music and products based on user interests.
+
+Personalized Advertising: Displays advertisements according to users' interests.
+
+
+
+
+
+6. IMDb Movie Review Application
+Machine Learning is used in IMDb (Internet Movie Database) to analyze movie reviews and understand users' opinions.
+
+Sentiment Analysis: Identifies whether a movie review is positive or negative.
+
+Review Classification: Classifies reviews based on users' opinions.
+
+Rating Prediction: Helps analyze user ratings and movie preferences.

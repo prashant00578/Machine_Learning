@@ -1,0 +1,152 @@
+
+
+
+
+
+1. What is Feature Scaling?
+Feature Scaling is a technique used to bring numerical features into a similar range so that one feature 
+does not dominate another because of its larger values.
+
+Example: Age = 25, Salary = 50000.
+Original Data
+     ↓
+Age = 25, Salary = 50000
+     ↓
+Feature Scaling
+     ↓
+Similar Range of Values
+
+
+
+
+
+
+
+2. Why Do We Need Feature Scaling?
+It prevents features with larger values from dominating smaller features and helps many ML algorithms learn better.
+
+Example: Area = 2000 and Bedrooms = 3.
+Different Scales
+      ↓
+Feature Scaling
+      ↓
+Similar Scales
+      ↓
+Better Model Learning
+
+
+
+
+
+
+
+3. Types of Feature Scaling
+There are two main types:
+       Feature Scaling
+             |
+       ┌─────┴─────┐
+       ↓           ↓
+Standardization  Normalization
+
+
+- Standardization: Mean = 0 and Standard Deviation = 1.
+- Normalization: Converts values into a fixed range, usually 0 to 1.
+
+
+
+
+
+
+
+4. Standardization – Intuition
+Standardization converts data so that its Mean becomes 0 and Standard Deviation becomes 1.
+
+Formula:
+\[
+Z = \frac{X-\mu}{\sigma}
+\]
+
+- X = Original value
+- μ = Mean
+- σ = Standard Deviation
+- Z = Standardized value
+Example: Mean = 50, SD = 10, X = 70.
+Original Value = 70
+       ↓
+Standardization
+       ↓
+Z = (70 - 50) / 10
+       ↓
+Z = 2
+
+It means the value is 2 standard deviations above the mean.
+
+
+
+
+
+
+5. Impact of Outliers on Standardization
+Outliers are extremely high or low values that are different from other values.
+
+They can change the Mean and Standard Deviation, affecting standardized values.
+Normal Data
+10, 20, 30, 40, 50
+       ↓
+Add Outlier
+       ↓
+10, 20, 30, 40, 500
+       ↓
+Mean and SD Change
+       ↓
+Standardized Values Change
+
+Remember: Standardization does not remove outliers.
+
+
+
+
+
+6. Why Is Scaling Important?
+- Prevents large-value features from dominating.
+- Helps distance-based algorithms.
+- Can improve model training speed.
+- Helps optimization algorithms work better.
+Algorithms that need scaling:
+- KNN
+- K-Means
+- SVM
+- Logistic Regression
+- PCA
+- Neural Network
+
+
+
+
+7. When Should You Use Standardization?
+Use Standardization when:
+- Features have different scales.
+- Data is approximately normally distributed.
+- Using algorithms like SVM, KNN, PCA or Logistic Regression.
+
+Diagram:
+Different Feature Scales
+         ↓
+Use Standardization
+         ↓
+Mean = 0, SD = 1
+         ↓
+Train ML Model
+
+
+
+
+
+
+Standardization → Mean = 0, SD = 1
+
+Normalization → Range = 0 to 1
+
+Outliers → Can affect scaling
+
+Decision Trees → Generally don't need scaling

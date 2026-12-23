@@ -1,0 +1,50 @@
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+Batch Learning
+
+Definition: Batch Learning is a machine learning approach in which the model is trained using the complete available 
+dataset together. After training, the model is used to make predictions.
+
+Example: A college uses students' previous examination records to train a model and predict students' future performance.
+
+
+
+Complete Dataset
+     ↓
+Batch Training
+     ↓
+Trained Model
+     ↓
+Model Deployment
+     ↓
+Prediction
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
+
+
+Offline Learning
+Definition: Offline Learning is a type of machine learning in which the model is trained using available data
+and after training, it is deployed to make predictions. It does not learn continuously from new data.
+
+Example: A company trains a model using old customer data to predict customer purchases. After training, the model is 
+used to make predictions without continuously updating itself.
+
+
+Training Data
+     ↓
+Model Training
+     ↓
+Trained Model
+     ↓
+Model Deployment
+     ↓
+Prediction on New Data
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------

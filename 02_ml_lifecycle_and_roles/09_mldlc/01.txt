@@ -1,0 +1,25 @@
+
+
+Machine Learning Life Cycle -
+
+1. Gathering Data: It is the process of collecting relevant data from different sources to train a machine learning model.
+
+2. Data Preparation: It is the process of organizing and preparing collected data for further processing and model training.
+
+3. Data Wrangling: It is the process of cleaning, transforming and converting raw data into a suitable format for analysis.
+
+4. Analyze Data: It is the process of examining data to identify patterns, relationships and useful information.
+
+5. Train the Model: It is the process of teaching a machine learning model using training data so that it can learn 
+patterns and make predictions.
+
+6. Test the Model: It is the process of evaluating a trained model using unseen data to check its accuracy and performance.
+
+7. Deployment: It is the process of making a trained machine learning model available for real-world use.
+
+8. Beta Testing: It is the process of testing a deployed model in a real-world environment with a limited number of 
+users to identify errors and collect feedback.
+
+9. Optimization: It is the process of improving a machine learning model's performance, accuracy and efficiency by 
+making necessary changes.
+

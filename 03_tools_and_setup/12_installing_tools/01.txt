@@ -1,0 +1,20 @@
+
+
+Installing Anaconda
+
+
+Spyder
+
+
+Jupyter Notebook
+
+
+Virtual Environment
+
+
+Using Kaggle
+
+
+Google Collab
+
+
