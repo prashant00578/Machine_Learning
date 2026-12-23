@@ -2,7 +2,7 @@
 
 
 
-Feature Engineering
+Feature Engineering -- 
 
 Feature Engineering is the process of converting raw data into useful features so that a Machine Learning model can understand patterns and make better predictions.
 Diagram: Types of Feature Engineering
