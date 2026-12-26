@@ -1,0 +1,103 @@
+
+
+
+
+1. SKLearn Pipelines
+A Pipeline is a sequence of steps that combines multiple preprocessing and machine learning operations into one workflow.
+
+Example: Imputation → Scaling → Model Training.
+
+
+
+
+
+2. Example Through Titanic Dataset
+The Titanic dataset is used to predict whether a passenger survived or not based on features such as age, gender, passenger class and fare.
+- Input: Passenger information.
+- Output: Survived (1) or Not Survived (0).
+
+
+
+
+
+3. Train/Test Split
+Train/Test Split is a technique used to divide a dataset into two parts:
+- Training data: Used to train the model.
+- Testing data: Used to evaluate model performance.
+Common ratio: 80% training and 20% testing.
+
+
+
+
+
+4. Applying Imputation
+Imputation is a technique used to fill missing values in a dataset.
+
+Common strategies:
+- Mean: Replaces missing values with the average.
+- Median: Replaces missing values with the middle value.
+- Mode: Replaces missing values with the most frequent value.
+- Constant: Replaces missing values with a fixed value.
+
+
+
+
+
+5. Pickling the Model
+Pickling is a process of saving a trained Machine Learning model into a file so that it can be reused later without training again.
+
+Example: Saving a model as model.pkl.
+
+
+
+
+
+6. Strategy for the Pipeline
+A pipeline strategy means deciding the order of preprocessing and model training steps.
+
+Typical steps:
+1. Handle missing values.
+2. Encode categorical data.
+3. Scale numerical data.
+4. Train the Machine Learning model.
+
+
+
+
+
+
+7. Creating Pipeline
+Creating a Pipeline means combining multiple preprocessing steps and a Machine Learning model into a single workflow.
+
+Example: Imputer → Scaler → Logistic Regression.
+
+
+
+
+
+8. Pipeline vs make_pipeline
+Pipeline	make_pipeline
+Requires step names.	Automatically generates step names.
+More control over naming.	Easier and shorter to use.
+Uses explicit names.	Uses class names automatically.
+
+
+
+
+
+9. Explore the Pipeline
+Exploring a Pipeline means checking its individual steps, parameters and results to understand how the complete workflow works.
+
+
+
+
+
+
+10. Cross Validation Using Pipeline
+Cross Validation is a technique used to evaluate model performance by dividing the training data into multiple parts (folds).
+
+When Pipeline is used with Cross Validation:
+- Preprocessing is performed separately within each training fold.
+- The model is trained and evaluated on different folds.
+- It helps prevent data leakage.
+- It provides a more reliable performance estimate.
