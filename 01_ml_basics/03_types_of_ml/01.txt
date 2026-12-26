@@ -25,7 +25,8 @@ Main algorithms:
 
 
 2. Unsupervised Learning
-Definition: Unsupervised learning is a type of machine learning in which a computer learns from unlabelled data. It finds hidden patterns, groups or relationships in the data without being given correct answers.
+Definition: Unsupervised learning is a type of machine learning in which a computer learns from unlabelled data. 
+It finds hidden patterns, groups or relationships in the data without being given correct answers.
 
 Examples:
 - Customer grouping: Grouping customers according to their shopping habits.

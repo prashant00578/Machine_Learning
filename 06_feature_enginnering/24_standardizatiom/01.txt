@@ -61,10 +61,9 @@ Standardization  Normalization
 4. Standardization – Intuition
 Standardization converts data so that its Mean becomes 0 and Standard Deviation becomes 1.
 
-Formula:
-\[
-Z = \frac{X-\mu}{\sigma}
-\]
+
+Z = ( x - mu ) / sigma
+
 
 - X = Original value
 - μ = Mean
@@ -127,7 +126,8 @@ Algorithms that need scaling:
 Use Standardization when:
 - Features have different scales.
 - Data is approximately normally distributed.
-- Using algorithms like SVM, KNN, PCA or Logistic Regression.
+- Using algorithms like SVM, KNN, PCA or Logistic Regression, artificial neural network , gradient descent
+
 
 Diagram:
 Different Feature Scales

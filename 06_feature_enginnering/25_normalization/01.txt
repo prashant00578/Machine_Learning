@@ -1,0 +1,150 @@
+
+
+
+1. What is Normalization?
+Normalization is a feature scaling technique used to bring numerical data into a common range so that 
+features with larger values do not dominate smaller ones.
+
+Benefits:
+- Makes features comparable.
+- Improves ML model performance.
+- Helps distance-based algorithms like KNN and K-Means.
+- Helps gradient-based algorithms converge faster.4
+
+
+
+
+
+2. Min-Max Scaling
+Transforms data into a fixed range, usually 0 to 1.
+
+Formula:
+
+X_scaled = (X - X_min) / (X_max - X_min)
+
+Key Points:
+- Minimum value becomes 0.
+- Maximum value becomes 1.
+- Sensitive to outliers.
+- Useful when a fixed range is required.
+
+
+
+
+
+
+3. Code Example
+MinMaxScaler calculates the minimum and maximum values of each feature and scales the data accordingly.
+- fit(): Learns minimum and maximum values.
+- transform(): Applies scaling.
+- fit_transform(): Performs both operations.
+
+
+
+
+
+
+
+4. Mean Normalization
+Centers data around its mean by subtracting the mean and dividing by the range.
+
+Formula:
+
+X_scaled = (X - X_mean) / (X_max - X_min)
+
+Key Points:
+- Mean becomes 0.
+- Data is centered around zero.
+- Sensitive to outliers.
+
+
+
+
+
+
+5. MaxAbs Scaling
+Divides each value by the maximum absolute value of its feature.
+
+Formula:
+
+X_scaled = X / max(|X|)
+
+Key Points:
+- Values lie between -1 and +1.
+- Preserves zero values.
+- Suitable for sparse datasets.
+- Sensitive to outliers.
+
+
+
+
+
+
+
+6. Robust Scaling
+Uses median and Interquartile Range (IQR) instead of mean and range.
+
+Formula:
+
+X_scaled = (X - Median) / IQR
+
+IQR = Q3 - Q1
+
+Where:
+- Q1 = 25th percentile.
+- Q3 = 75th percentile.
+Key Points:
+- Less affected by outliers.
+- Suitable for datasets containing extreme values.
+- Does not produce a fixed output range.
+
+
+
+
+
+
+
+7. Normalization vs Standardization
+Normalization (Min-Max Scaling):
+
+Formula:
+
+X_scaled = (X - X_min) / (X_max - X_min)
+- Usually scales values between 0 and 1.
+- Uses minimum and maximum values.
+- Sensitive to outliers.
+Standardization (Z-score Scaling):
+
+Formula:
+
+Z = (X - Mean) / Standard Deviation
+- Mean becomes 0.
+- Standard deviation becomes 1.
+- No fixed output range.
+- Also sensitive to outliers.
+
+
+
+
+
+
+
+8. Which Scaling Technique Should You Use?
+- MinMaxScaler: When values need to be between 0 and 1.
+- StandardScaler: When data needs mean 0 and standard deviation 1.
+- RobustScaler: When data contains outliers.
+- MaxAbsScaler: For sparse datasets with many zero values.
+- Mean Normalization: When data needs to be centered around its mean.
+
+
+
+
+
+
+
+
+9. Important Points to Remember
+- KNN, K-Means, SVM and Neural Networks generally benefit from feature scaling.
+- Decision Trees and Random Forest generally do not require scaling.
+- Always fit the scaler on training data only and use the same scaler to transform test data to prevent data leakage.
+- Normalization and standardization are both feature scaling techniques but use different formulas.

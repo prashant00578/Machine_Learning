@@ -1,0 +1,97 @@
+
+
+
+
+1. One-Hot Encoding (OHE)
+
+Definition: Converts categorical data into numerical values (0 and 1), where each category gets a separate column.
+
+Example:
+
+Original dataset:
+
+| Student | City   |
+| ------- | ------ |
+| A       | Delhi  |
+| B       | Mumbai |
+| C       | Pune   |
+
+After OHE:
+
+| Student | Delhi | Mumbai | Pune |
+| ------- | ----- | ------ | ---- |
+| A       | 1     | 0      | 0    |
+| B       | 0     | 1      | 0    |
+| C       | 0     | 0      | 1    |
+
+
+
+
+
+
+
+2. Dummy Variable Trap
+
+Definition: Occurs when one dummy variable can be predicted using other dummy variables, causing multicollinearity.
+
+Example:
+
+| City | Delhi | Mumbai | Pune |
+| ---- | ----- | ------ | ---- |
+| A    | 1     | 0      | 0    |
+| B    | 0     | 1      | 0    |
+| C    | 0     | 0      | 1    |
+
+Since Delhi + Mumbai + Pune = 1, one column is unnecessary.
+
+Solution: Drop one column.
+
+| City | Delhi | Mumbai |
+| ---- | ----- | ------ |
+| A    | 1     | 0      |
+| B    | 0     | 1      |
+| C    | 0     | 0      |
+
+
+
+
+
+
+
+
+3. OHE Using Most Frequent Variables
+
+Definition: Keeps only the most frequent categories as separate columns and groups the remaining categories into one category called Other.
+
+Example:
+
+Original dataset:
+
+| City    | Frequency |
+| ------- | --------- |
+| Delhi   | 50        |
+| Mumbai  | 30        |
+| Pune    | 10        |
+| Jaipur  | 5         |
+| Lucknow | 3         |
+| Kanpur  | 2         |
+
+Keep the top 3 frequent cities.
+
+After grouping:
+
+| City   | Frequency |
+| ------ | --------- |
+| Delhi  | 50        |
+| Mumbai | 30        |
+| Pune   | 10        |
+| Other  | 10        |
+
+After OHE:
+
+| Delhi | Mumbai | Pune | Other |
+| ----- | ------ | ---- | ----- |
+| 1     | 0      | 0    | 0     |
+| 0     | 1      | 0    | 0     |
+| 0     | 0      | 1    | 0     |
+| 0     | 0      | 0    | 1     |

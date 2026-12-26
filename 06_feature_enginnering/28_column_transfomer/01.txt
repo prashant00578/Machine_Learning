@@ -1,0 +1,9 @@
+
+
+
+
+
+Column Transformer in Scikit-Learn
+
+
+Column Transformer is a Scikit-Learn tool used to apply different preprocessing techniques to different columns of a dataset.

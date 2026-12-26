@@ -1,0 +1,131 @@
+
+
+
+
+Machine Learning algorithms generally work with numerical data, but real-world datasets often contain 
+categorical data (text values).
+
+Encoding is the process of converting categorical data into numerical values.
+
+Types of categorical data:
+- Nominal Data
+- Ordinal Data
+
+
+
+
+
+2. What is Ordinal Data?
+Ordinal data is categorical data in which categories have a meaningful order or ranking.
+
+Example:
+
+| Size | Encoding |
+
+| Small | 1 |
+| Medium | 2 |
+| Large | 3 |
+
+Other examples:
+- Education: School, Graduate, Postgraduate.
+- Rating: Poor, Average, Good, Excellent.
+- Satisfaction: Low, Medium, High.
+
+Key Point: Ordinal data has a meaningful order.
+
+
+
+
+
+3. Label Encoding
+Label Encoding converts categorical values into numerical labels.
+
+Example:
+
+| City | Encoded Value |
+| Delhi | 0 |
+| Mumbai | 1 |
+| Kanpur | 2 |
+| Jaipur | 3 |
+
+Key Points:
+- Each category gets a unique number.
+- Converts text into numerical data.
+- Numbers may be assigned without any meaningful order.
+- Commonly used for target labels (y).
+
+
+
+
+
+
+4. How Ordinal Encoding Works?
+Ordinal Encoding converts categorical data into numbers while preserving the meaningful order of categories.
+
+Example:
+
+| Education | Encoded Value |
+| School | 1 |
+| Graduate | 2 |
+| Postgraduate | 3 |
+| PhD | 4 |
+
+Working:
+1. Identify unique categories.
+2. Decide their correct order.
+3. Assign numerical values according to that order.
+4. Replace original categories with numerical values.
+
+Key Points:
+- Preserves category ranking.
+- Useful for ordered categorical features.
+- Usually does not increase the number of columns.
+- Avoid using it for nominal data when artificial numerical order could mislead the model.
+
+
+
+
+
+
+5. Nominal vs Ordinal Data
+
+Nominal Data:
+- No ranking.
+- Categories are unordered.
+- Examples: Colors, Cities.
+
+Ordinal Data:
+- Has ranking.
+- Categories are ordered.
+- Examples: Sizes, Ratings.
+
+
+
+
+
+
+
+6. Label Encoding vs Ordinal Encoding
+
+Label Encoding:
+- Assigns numerical labels.
+- Often used for target labels.
+- No meaningful order is necessary.
+
+Ordinal Encoding:
+- Assigns numbers based on category order.
+- Used for categorical input features.
+- Meaningful order is important.
+
+Important:
+- In Scikit-learn, LabelEncoder is intended for target labels (y).
+- OrdinalEncoder is intended for input features (X).
+
+
+
+
+
+- Nominal = No order.
+- Ordinal = Order exists.
+- Label Encoding = Numerical labels.
+- Ordinal Encoding = Numerical values with meaningful ranking.
