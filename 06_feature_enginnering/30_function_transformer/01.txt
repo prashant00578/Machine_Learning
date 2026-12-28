@@ -1,0 +1,148 @@
+
+
+
+
+1. FUNCTION TRANSFORMER
+
+Definition:
+Function Transformer is a Scikit-Learn tool used to apply mathematical functions like Log, Square, Square Root and Reciprocal to dataset columns.
+
+Example:
+Original X     Log(X)
+1              0
+10             2.30
+100            4.61
+
+
+
+
+
+2. HOW TO FIND IF DATA IS NORMAL?
+
+Definition:
+Normality checking is the process of determining whether data follows a normal distribution (bell-shaped curve).
+
+Methods:
+- Histogram – Checks the shape of data.
+- Skewness – Checks data symmetry.
+- Q-Q Plot – Compares data with a normal distribution.
+- Shapiro-Wilk Test – Statistical test for normality.
+
+
+
+
+
+3. Q-Q PLOT (QUANTILE-QUANTILE PLOT)
+
+Definition:
+Q-Q Plot is a graphical technique used to check whether data follows a normal distribution.
+
+- Points close to a straight line = Approximately normal data.
+- Points far from the straight line = Data may not be normal.
+
+
+
+
+
+4. LOG TRANSFORMATION
+
+Definition:
+Log Transformation converts data into logarithmic values to reduce positive skewness.
+
+Formula:
+X' = log(X)
+
+Example:
+X       Log(X)
+1       0
+10      2.30
+100     4.61
+1000    6.91
+
+
+
+
+
+5. THREE MORE TRANSFORMATIONS
+
+Other mathematical transformations used in Machine Learning are:
+
+1. Reciprocal Transformation
+2. Square Transformation
+3. Square Root Transformation
+
+
+
+
+
+6. RECIPROCAL TRANSFORMATION
+
+Definition:
+Reciprocal Transformation converts each value into its reciprocal to reduce positive skewness.
+
+Formula:
+X' = 1/X
+
+Example:
+X       1/X
+1       1
+2       0.5
+4       0.25
+5       0.2
+
+
+
+
+7. SQUARE TRANSFORMATION
+
+Definition:
+Square Transformation multiplies each value by itself and can help reduce negative skewness.
+
+Formula:
+X' = X²
+
+Example:
+X       X²
+1       1
+2       4
+3       9
+4       16
+5       25
+
+
+
+
+
+8. SQUARE ROOT TRANSFORMATION
+
+Definition:
+Square Root Transformation converts each value into its square root to reduce positive skewness.
+
+Formula:
+X' = √X
+
+Example:
+X       √X
+1       1
+4       2
+9       3
+16      4
+25      5
+
+
+
+
+
+
+Function Transformer = Applies mathematical functions.
+Normality Check = Checks normal distribution.
+Q-Q Plot = Visual check of normality.
+Log Transform = Reduces positive skewness.
+Reciprocal Transform = Reduces positive skewness.
+Square Transform = Can reduce negative skewness.
+Square Root Transform = Reduces positive skewness.
+
+IMPORTANT:
+- Log Transformation requires positive values.
+- Reciprocal Transformation cannot use zero.
+- Square Root Transformation requires non-negative values.
