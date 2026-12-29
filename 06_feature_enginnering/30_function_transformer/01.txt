@@ -5,7 +5,8 @@
 1. FUNCTION TRANSFORMER
 
 Definition:
-Function Transformer is a Scikit-Learn tool used to apply mathematical functions like Log, Square, Square Root and Reciprocal to dataset columns.
+Function Transformer is a Scikit-Learn tool used to apply mathematical functions like Log, Square, Square Root and 
+Reciprocal to dataset columns.
 
 Example:
 Original X     Log(X)

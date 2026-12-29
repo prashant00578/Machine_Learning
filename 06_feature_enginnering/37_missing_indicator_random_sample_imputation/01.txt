@@ -1,0 +1,126 @@
+
+
+
+
+Handling Missing Categorical Data
+
+Categorical data contains labels or categories instead of numerical values.
+
+Examples:
+- Gender: Male, Female
+- City: Delhi, Mumbai, Kanpur
+- Education: School, Graduate, Postgraduate
+- Embarked: C, Q, S
+
+When categorical columns contain missing values (NaN), we need to replace them before training many machine learning models.
+
+There are two common methods:
+
+
+
+
+
+1. Simple Imputer – Constant Strategy
+
+- Replaces all missing values with a fixed value specified by us.
+- The replacement value can be an existing category or a new category.
+- Common replacement values are:
+  "Missing", "Unknown", "Not Available".
+- It does not calculate the most frequent category.
+- It simply inserts the constant value wherever data is missing.
+
+Example:
+
+Before Imputation:
+City
+Delhi
+Mumbai
+NaN
+Kanpur
+NaN
+
+After Imputation using "Missing":
+City
+Delhi
+Mumbai
+Missing
+Kanpur
+Missing
+
+Advantages:
+- Simple and easy to implement.
+- Preserves information that a value was missing.
+- Useful when missingness itself may contain information.
+
+
+
+
+
+2. Most Frequent Imputation (Mode Imputation)
+
+- Replaces missing values with the most frequently occurring category in a column.
+- The most frequent category is also called the Mode.
+- It is useful when a category occurs more frequently than others.
+- It does not create a new category.
+
+Example:
+
+Before Imputation:
+City
+Delhi
+Mumbai
+Delhi
+NaN
+Kanpur
+Delhi
+NaN
+
+Frequency:
+- Delhi = 3
+- Mumbai = 1
+- Kanpur = 1
+
+Mode = Delhi
+
+After Imputation:
+City
+Delhi
+Mumbai
+Delhi
+Delhi
+Kanpur
+Delhi
+Delhi
+
+Advantages:
+- Easy to understand and implement.
+- Maintains an existing category.
+- Useful when missing values are relatively few.
+
+
+
+
+
+3. Difference Between Both Methods
+
+Simple Imputer (Constant):
+- Replaces missing values with a fixed value.
+- Can create a new category.
+- Preserves missingness information.
+- Example: "Missing".
+
+Most Frequent Imputation:
+- Replaces missing values with the mode.
+- Uses an existing category.
+- Does not explicitly preserve missingness.
+- Example: "Delhi".
+
+
+- Simple Imputer (Constant): Fills missing values with a specified fixed category.
+- Most Frequent Imputation: Fills missing values with the most common category.
+- Mode: The category that occurs most frequently.
+- Both methods are used to handle missing categorical data.
+
+Important:
+- Always calculate the mode or learn the imputation value using training data only.
+- Apply the learned value to test data to avoid data leakage.

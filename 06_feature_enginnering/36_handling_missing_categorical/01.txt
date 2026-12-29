@@ -1,0 +1,87 @@
+
+
+
+
+Handling Missing Numerical Data
+
+1. Missing Numerical Data
+- Missing numerical data means some values are absent (NaN) in a numerical column.
+- Missing values can reduce model accuracy or cause errors during training.
+- We handle missing values using Imputation.
+
+
+
+
+
+
+2. Mean / Median Imputation
+- Imputation means replacing missing values with a suitable value.
+- Mean Imputation: Replace missing values with the average of the column.
+  Formula: Mean = Sum of all values / Number of values
+- Median Imputation: Replace missing values with the middle value after sorting.
+- Mean is sensitive to outliers.
+- Median is better when data contains outliers or is skewed.
+
+Example:
+Data = [10, 20, NaN, 30, 40]
+
+Mean = 25
+Median = 25
+
+Missing value is replaced with 25.
+
+
+
+
+
+
+3. Imputation Using Scikit-learn
+- Scikit-learn provides SimpleImputer to handle missing values.
+- It supports strategies such as:
+  a) mean: Replace with column mean.
+  b) median: Replace with column median.
+  c) most_frequent: Replace with most frequent value.
+  d) constant: Replace with a fixed value.
+- Fit the imputer on training data and use it to transform both training and testing data.
+- This prevents data leakage.
+
+
+
+
+
+4. Arbitrary Value Imputation
+- Replace missing values with a fixed, manually selected number.
+- Common values: 0, -1, or another value outside the normal data range.
+- It helps the model identify that a value was missing.
+- The selected value should be meaningful and suitable for the dataset.
+
+Example:
+Age = [20, 25, NaN, 35, 40]
+
+After replacing NaN with -1:
+Age = [20, 25, -1, 35, 40]
+
+
+
+
+
+5. End of Distribution Imputation
+- Replace missing values with a value located at the extreme end of the data distribution.
+- For normally distributed data, a common choice is:
+  Mean + 3 × Standard Deviation
+  or
+  Mean - 3 × Standard Deviation
+- The selected extreme value represents missing observations.
+- It can help the model distinguish missing values from normal values.
+- It may create outliers, so use it carefully.
+
+
+
+
+
+- Mean: Best for roughly symmetric data without major outliers.
+- Median: Useful for skewed data or data with outliers.
+- SimpleImputer: Scikit-learn tool for missing-value handling.
+- Arbitrary Value: Replace missing values with a fixed number.
+- End of Distribution: Replace missing values with an extreme value.
+- Always fit the imputer on training data only.

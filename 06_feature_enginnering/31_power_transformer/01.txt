@@ -1,0 +1,58 @@
+
+
+
+
+1. BOX-COX TRANSFORMATION
+
+Definition:
+Box-Cox is a mathematical transformation used to reduce skewness and make data more normally distributed.
+
+- Works only with positive values.
+- Cannot handle zero or negative values.
+- Uses Lambda (λ) to control the transformation.
+
+Formula:
+X' = (X^λ - 1) / λ     if λ ≠ 0
+X' = ln(X)             if λ = 0
+
+Example:
+Original Data: 1, 4, 9, 16
+Transformed Data (λ = 0.5): 0, 2, 4, 6
+
+
+
+
+
+
+
+2. YEO-JOHNSON TRANSFORMATION
+
+Definition:
+Yeo-Johnson is a mathematical transformation used to reduce skewness and make data more normally distributed.
+
+- Works with positive values.
+- Works with negative values.
+- Works with zero values.
+- Uses Lambda (λ) to control the transformation.
+
+Example:
+Original Data: -5, -2, 0, 5, 10
+
+Yeo-Johnson can transform all these values.
+
+
+
+
+
+
+DIFFERENCE:
+
+Box-Cox:
+- Only positive values.
+- Cannot handle zero or negative values.
+
+Yeo-Johnson:
+- Handles positive, negative and zero values.
+
+IMPORTANT:
+Both transformations are used to reduce skewness and make data approximately normally distributed.

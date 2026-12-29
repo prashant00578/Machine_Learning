@@ -1,0 +1,86 @@
+
+
+
+1. Missing Data
+- Missing data means some values are absent from a dataset.
+- Missing values are commonly represented as NaN or NULL.
+- Missing data can affect model performance and reduce the amount of usable data.
+- Different techniques are used to handle missing values.
+
+
+
+
+2. Complete Case Analysis (CCA)
+- CCA is a technique in which rows containing one or more missing values are removed.
+- Only rows with complete data are retained.
+- It is also called Listwise Deletion.
+
+Example:
+
+Original Data:
+
+Age    Salary
+20     20000
+25     NaN
+NaN    30000
+30     40000
+
+After CCA:
+
+Age    Salary
+20     20000
+30     40000
+
+
+
+
+3. Assumptions for CCA
+- Missing values should occur in a small proportion of the dataset.
+- Missingness should be completely random (MCAR).
+- Removing incomplete rows should not introduce bias into the dataset.
+- The remaining data should still represent the original population.
+
+MCAR (Missing Completely At Random):
+- Missingness is unrelated to any variable, whether observed or unobserved.
+- Example: Some survey responses are lost due to a random technical error.
+
+
+
+
+
+4. Advantages of CCA
+- Simple and easy to understand.
+- Easy to implement.
+- Does not require calculating replacement values.
+- Maintains the original values of the remaining observations.
+- Can work well when only a small number of rows have missing values.
+
+
+
+
+
+5. Disadvantages of CCA
+- Removes entire rows even if only one value is missing.
+- Can result in significant data loss.
+- Reduces the size of the dataset.
+- Can introduce bias if missingness is not completely random.
+- May reduce model performance due to less training data.
+
+
+
+
+6. When to Use CCA?
+- When the percentage of missing rows is very small.
+- When missing values are completely random (MCAR).
+- When enough complete observations remain after removing rows.
+- When removing rows does not significantly change the distribution of the data.
+
+
+
+
+- CCA = Remove rows containing missing values.
+- Also called Listwise Deletion.
+- Main assumption = MCAR.
+- Advantage = Simple and easy to implement.
+- Disadvantage = Loss of data and possible bias.
+- Use CCA when missing data is small and randomly distributed.
