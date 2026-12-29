@@ -1,0 +1,102 @@
+
+
+
+
+These metrics are used to evaluate how well a Linear Regression model predicts values. They help us measure the 
+difference between actual values and predicted values.
+
+## 1. MAE (Mean Absolute Error)
+
+- MAE measures the average absolute difference between actual and predicted values.
+- It tells us how far our model's predictions are from the actual values on average.
+- Absolute means we ignore whether the error is positive or negative.
+- A lower MAE indicates better model performance.
+- MAE is less sensitive to large errors compared to MSE.
+
+**Formula:**
+
+MAE = (1/n) * Sum of |Actual Value - Predicted Value|
+
+Where:
+
+- Actual Value = The original value.
+- Predicted Value = The value predicted by the model.
+- n = Total number of observations.
+
+## 2. MSE (Mean Squared Error)
+
+- MSE measures the average of the squared differences between actual and predicted values.
+- It squares each error before calculating the average.
+- Squaring makes large errors significantly more impactful.
+- A lower MSE indicates better model performance.
+- MSE is sensitive to outliers because large errors receive a higher penalty.
+
+**Formula:**
+
+MSE = (1/n) * Sum of (Actual Value - Predicted Value)^2
+
+## 3. RMSE (Root Mean Squared Error)
+
+- RMSE is the square root of Mean Squared Error.
+- It measures the typical prediction error of a model.
+- It penalizes large errors more than MAE does.
+- RMSE is expressed in the same unit as the target variable.
+- A lower RMSE indicates better model performance.
+
+**Formula:**
+
+RMSE = Square Root of [(1/n) * Sum of (Actual Value - Predicted Value)^2]
+
+## 4. R2 Score (R-Squared Score)
+
+- R2 Score is also called the coefficient of determination.
+- It tells us how well the model explains the variation in the target variable.
+- It compares the model's predictions with a baseline that always predicts the mean.
+- An R2 score of 1 means the model explains all the variation in the data.
+- An R2 score of 0 means the model performs like the mean-prediction baseline.
+
+**Formula:**
+
+R2 = 1 - (SS_res / SS_tot)
+
+Where:
+
+- SS_res = Sum of squared residuals (prediction errors).
+- SS_tot = Total sum of squares (variation around the actual mean).
+
+**Important:** R2 can also be negative when the model performs worse than the mean-prediction baseline.
+
+## 5. Adjusted R2 Score
+
+- Adjusted R2 is a modified version of the R2 score.
+- It considers the number of independent variables used in the model.
+- Normal R2 generally increases or stays the same when new features are added.
+- Adjusted R2 penalizes unnecessary features that do not improve the model sufficiently.
+- It is useful when comparing models with different numbers of independent variables.
+
+**Formula:**
+
+Adjusted R2 = 1 - [(1 - R2) * (n - 1) / (n - k - 1)]
+
+Where:
+
+- n = Number of observations.
+- k = Number of independent variables.
+- R2 = R-squared score.
+
+## Quick Comparison
+
+| Metric | What it measures | Better value |
+|---|---|---|
+| MAE | Average absolute error | Lower |
+| MSE | Average squared error | Lower |
+| RMSE | Square root of average squared error | Lower |
+| R2 Score | Explained variation | Higher |
+| Adjusted R2 | Explained variation with feature penalty | Higher |
+
+**Remember:**
+
+- MAE, MSE and RMSE measure prediction errors.
+- R2 and Adjusted R2 measure how well the model explains variation.
+- For MAE, MSE and RMSE, lower is better.
+- For R2 and Adjusted R2, higher is generally better.

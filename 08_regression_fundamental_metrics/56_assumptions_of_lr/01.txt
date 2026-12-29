@@ -1,0 +1,93 @@
+
+
+
+# Main Assumptions of Linear Regression
+
+Linear Regression makes certain assumptions about the data. These assumptions help ensure that the model produces reliable predictions and that statistical conclusions are meaningful.
+
+## 1. Linear Relationship
+
+- Linear Regression assumes that there is a linear relationship between independent variables (X) and the dependent variable (Y).
+- This means that changes in independent variables should have a consistent linear relationship with the target variable.
+- The relationship can be represented using a straight line (Simple Linear Regression) or a plane (Multiple Linear Regression).
+- If the relationship is highly non-linear, Linear Regression may not perform well.
+- We can check this assumption using scatter plots and residual plots.
+
+**Example:**
+
+If study hours increase, student marks should increase or decrease in an approximately linear pattern.
+
+## 2. Multicollinearity
+
+- Multicollinearity occurs when two or more independent variables are highly correlated with each other.
+- Linear Regression assumes that independent variables should not have perfect or excessively high correlation with one another.
+- High multicollinearity makes it difficult to identify the individual effect of each independent variable.
+- It can make regression coefficients unstable and difficult to interpret.
+- We can detect multicollinearity using a correlation matrix or VIF (Variance Inflation Factor).
+
+**Example:**
+
+Suppose we use:
+- X1 = Study Hours
+- X2 = Time Spent Studying
+
+If both variables contain almost the same information, they may have high multicollinearity.
+
+**VIF Interpretation:**
+
+- VIF = 1: No correlation with other independent variables.
+- VIF between 1 and 5: Usually acceptable.
+- VIF above 5: May indicate high multicollinearity.
+- VIF above 10: Often considered a serious concern.
+
+## 3. Normality of Residuals
+
+- Linear Regression assumes that residuals are approximately normally distributed for standard statistical inference.
+- Residuals are the differences between actual values and predicted values.
+- Normality does not mean that independent or dependent variables must be normally distributed.
+- This assumption is particularly important for hypothesis testing and confidence intervals.
+- We can check normality using a histogram, Q-Q plot, or statistical tests.
+
+**Formula (Plain Text):**
+
+Residual = Actual Value - Predicted Value
+
+## 4. Homoscedasticity
+
+- Homoscedasticity means that the variance of residuals remains approximately constant across different predicted values.
+- In simple words, the spread of errors should remain roughly the same.
+- Residuals should not show a funnel-shaped or systematic pattern.
+- If the variance of errors changes, it is called heteroscedasticity.
+- We can check this assumption using a residual plot.
+
+**Example:**
+
+If prediction errors are small for lower values but become very large for higher values, heteroscedasticity may be present.
+
+## 5. No Autocorrelation of Errors
+
+- Linear Regression assumes that residuals should be independent of each other.
+- Autocorrelation occurs when the error of one observation is correlated with the error of another observation.
+- It is especially important in time-series data.
+- Positive autocorrelation means that nearby errors tend to move in the same direction.
+- We can detect autocorrelation using the Durbin-Watson test or residual autocorrelation plots.
+
+**Example:**
+
+In monthly sales prediction, if the model makes a positive error this month and tends to make a positive error next month, autocorrelation may be present.
+
+**Durbin-Watson Interpretation:**
+
+- Value close to 2: No significant autocorrelation.
+- Value close to 0: Positive autocorrelation.
+- Value close to 4: Negative autocorrelation.
+
+## Important Points to Remember
+
+- Linear Relationship = Relationship between X and Y should be linear.
+- Multicollinearity = Independent variables should not be highly correlated.
+- Normality of Residuals = Residuals should be approximately normally distributed.
+- Homoscedasticity = Variance of errors should remain constant.
+- No Autocorrelation = Errors should be independent of each other.
+
+**Note:** These assumptions are especially important for interpreting coefficients and performing statistical inference. Some violations affect inference more than prediction accuracy.

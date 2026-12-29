@@ -1,0 +1,188 @@
+
+
+
+
+1. What is Linear Regression?
+
+Linear Regression is a Machine Learning algorithm used to predict a numerical value based on existing data.
+
+Example:
+
+Suppose we collect data about students' study hours and exam marks.
+
+| Study Hours (X) | Marks (Y) |
+|---|---|
+| 1 | 20 |
+| 2 | 30 |
+| 3 | 40 |
+| 4 | 50 |
+| 5 | 60 |
+
+Now, if a student studies for 6 hours, Linear Regression can predict approximately 70 marks.
+
+Main Purpose:
+To understand the pattern in existing data, create a best-fit straight line, and use it to predict future values.
+
+
+
+
+
+
+2. Types of Linear Regression
+
+There are two basic types of Linear Regression:
+
+A. Simple Linear Regression
+
+Simple Linear Regression uses only one Independent Variable (X) to predict the output (Y).
+
+Example:
+- X = Study Hours
+- Y = Exam Marks
+
+We use study hours to predict exam marks.
+
+B. Multiple Linear Regression
+
+Multiple Linear Regression uses two or more Independent Variables to predict the output.
+
+Example:
+- X1 = Study Hours
+- X2 = Attendance
+- X3 = Previous Marks
+- Y = Final Marks
+
+We use multiple input variables to predict final marks.
+
+Difference:
+
+Simple Linear Regression = One Independent Variable.
+
+Multiple Linear Regression = Two or More Independent Variables.
+
+
+
+
+
+
+3. Simple Linear Regression
+
+Simple Linear Regression predicts an output using only one input variable.
+
+Formula:
+
+Y = b0 + b1X
+
+Where:
+
+- X = Input Variable (Study Hours)
+- Y = Predicted Output (Marks)
+- b0 = Intercept
+- b1 = Slope
+
+Example:
+
+Equation:
+
+Y = 10 + 10X
+
+If a student studies for 5 hours:
+
+Y = 10 + 10(5)
+
+Y = 10 + 50
+
+Y = 60
+
+Predicted Marks = 60
+
+A. Slope
+
+Slope tells us how much Y changes when X increases by one unit.
+
+Example:
+
+Slope = 10
+
+It means that when study hours increase by one hour, predicted marks increase by 10.
+
+B. Intercept
+
+Intercept tells us the predicted value of Y when X is zero.
+
+Example:
+
+Intercept = 10
+
+It means that when study hours are zero, the predicted marks are 10.
+
+
+
+
+
+
+
+4. Intuition – How Does Linear Regression Actually Work?
+
+Step 1: Plot the Actual Data
+
+First, we plot the actual values from the dataset on a graph.
+
+Each dot represents one observation or data point.
+
+Step 2: Draw the Best-Fit Line
+
+The algorithm finds a straight line that best represents the overall pattern of the data points.
+
+Step 3: Calculate the Error
+
+Error = Actual Value - Predicted Value
+
+Example:
+
+Actual Marks = 70
+
+Predicted Marks = 65
+
+Error = 70 - 65 = 5
+
+Step 4: Select the Best-Fit Line
+
+The algorithm finds a line that minimizes the total squared errors.
+
+This technique is called Ordinary Least Squares (OLS).
+
+Formula:
+
+SSE = Sum of (Actual Value - Predicted Value)^2
+
+The main aim of the algorithm is to minimize prediction errors.
+
+
+
+5. Important Terms
+
+1. Linear Regression: Used to predict numerical values.
+2. Simple Linear Regression: Uses only one independent variable.
+3. Multiple Linear Regression: Uses two or more independent variables.
+4. Slope: Tells how much Y changes when X increases.
+5. Intercept: Predicted value of Y when X = 0.
+6. Residual: Difference between actual and predicted values.
+7. Best-Fit Line: A line that best represents the pattern of data points.
+8. OLS: A technique used to minimize the sum of squared errors.
+
+
+
+Linear Regression = Prediction of numerical values.
+
+Simple Linear Regression = One Independent Variable.
+
+Multiple Linear Regression = Two or More Independent Variables.
+
+Slope = Rate of Change.
+
+Intercept = Starting Predicted Value.
+
+Residual = Actual Value - Predicted Value.
+
+OLS = Minimizes the Sum of Squared Errors.

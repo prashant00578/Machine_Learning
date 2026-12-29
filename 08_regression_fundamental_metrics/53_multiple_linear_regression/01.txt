@@ -1,0 +1,91 @@
+
+
+
+
+## 1. What is Multiple Linear Regression?
+
+- Multiple Linear Regression is used to predict a continuous numerical value using two or more independent variables.
+- It is an extension of Simple Linear Regression.
+- In Simple Linear Regression, we use only one independent variable.
+- In Multiple Linear Regression, we use multiple independent variables to make predictions.
+- The main objective is to find the best-fit plane or hyperplane that minimizes prediction errors.
+
+**Example:**
+
+Suppose we want to predict a student's marks using:
+
+- X1 = Study Hours
+- X2 = Attendance
+- X3 = Previous Exam Marks
+- Y = Final Exam Marks
+
+The model uses all three input features to predict final marks.
+
+## 2. Mathematical Equation
+
+**Formula (Plain Text):**
+
+Y_hat = b0 + b1X1 + b2X2 + b3X3 + ... + bnXn
+
+Where:
+
+- Y_hat = Predicted output.
+- b0 = Intercept.
+- b1, b2, b3 = Coefficients of independent variables.
+- X1, X2, X3 = Independent variables (features).
+- n = Total number of independent variables.
+
+## 3. Geometric Intuition
+
+**In Simple Linear Regression:**
+
+- We have one independent variable (X) and one dependent variable (Y).
+- Data points are represented in a 2D graph.
+- The model tries to find the best-fit straight line.
+- This line minimizes the squared vertical distances between actual and predicted values.
+
+**In Multiple Linear Regression:**
+
+- We have two or more independent variables.
+- With two independent variables, the data can be represented in a 3D coordinate system.
+- Instead of finding a straight line, the model finds a best-fit plane.
+- With more than two independent variables, the model finds a hyperplane in higher-dimensional space.
+- The best-fit plane or hyperplane minimizes the sum of squared residuals.
+
+## 4. Difference Between Simple and Multiple Linear Regression
+
+| Simple Linear Regression | Multiple Linear Regression |
+|---|---|
+| Uses one independent variable. | Uses two or more independent variables. |
+| Fits a straight line. | Fits a plane or hyperplane. |
+| Works in 2D space. | With two features, works in 3D space. |
+| Equation: Y_hat = b0 + b1X | Equation: Y_hat = b0 + b1X1 + b2X2 + ... |
+
+## 5. Main Objective
+
+- The model tries to find the best values of coefficients (b0, b1, b2, etc.).
+- These coefficients determine the slope and position of the plane or hyperplane.
+- The model calculates predicted values using these coefficients.
+- It calculates the difference between actual and predicted values.
+- It minimizes the Sum of Squared Errors (SSE) to find the best-fit model.
+
+**SSE Formula (Plain Text):**
+
+SSE = Sum of (Actual Value - Predicted Value)^2
+
+## 6. Important Points to Remember
+
+- Simple Linear Regression uses one input feature.
+- Multiple Linear Regression uses two or more input features.
+- One feature creates a best-fit line.
+- Two features create a best-fit plane.
+- More than two features create a hyperplane.
+- The model generally uses the Ordinary Least Squares (OLS) method to minimize squared errors.
+
+## Quick Revision
+
+Simple Linear Regression = Best-fit Line
+
+Multiple Linear Regression with 2 features = Best-fit Plane
+
+Multiple Linear Regression with more than 2 features = Hyperplane
